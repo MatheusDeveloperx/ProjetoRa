@@ -1,0 +1,14 @@
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.AssemblyInfoInputs.cache
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.AssemblyInfo.cs
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.csproj.CoreCompileInputs.cache
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\bin\Debug\net8.0\ProjetoRA.exe
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\bin\Debug\net8.0\ProjetoRA.deps.json
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\bin\Debug\net8.0\ProjetoRA.runtimeconfig.json
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\bin\Debug\net8.0\ProjetoRA.dll
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\bin\Debug\net8.0\ProjetoRA.pdb
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.dll
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\refint\ProjetoRA.dll
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.pdb
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ProjetoRA.genruntimeconfig.cache
+C:\Users\Matheus\Desktop\LinguagensEstudadas\LinguagemC#\CriaçõesMinhas\ProjetoRA\ProjetoRA\obj\Debug\net8.0\ref\ProjetoRA.dll
